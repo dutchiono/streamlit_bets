@@ -1,0 +1,70 @@
+[
+  {
+    "original_data": {
+      "title": "NFL Week 1: Chiefs vs Lions Odds and Betting Lines",
+      "link": "https://example.com/nfl-chiefs-lions-odds",
+      "published": "2024-09-05T20:00:00Z",
+      "summary": "The Kansas City Chiefs open their Super Bowl defense against the Detroit Lions. Current odds show Chiefs -3.5 with a total of 48.5 points.",
+      "feed_url": "https://feeds.feedburner.com/oddsshark/nfl",
+      "processed_at": "2024-09-05T20:30:00Z",
+      "odds_info": {
+        "has_odds": true,
+        "odds_type": "game_odds",
+        "teams": ["Chiefs", "Lions"],
+        "spread": "-3.5",
+        "moneyline": null,
+        "total": "48.5"
+      },
+      "source": "Oddsshark",
+      "sport_type": "NFL"
+    },
+    "analysis_timestamp": "2024-09-05T21:00:00Z",
+    "ai_insights": "The Chiefs are opening their Super Bowl defense at home, which typically provides a strong advantage. The -3.5 spread suggests the market expects a close game, but the Chiefs' experience and home-field advantage could be the difference maker.",
+    "betting_recommendations": "Consider the Chiefs -3.5 as they have a strong home record and the Lions may struggle with the pressure of opening night on the road.",
+    "confidence_score": 0.85,
+    "risk_assessment": "Medium",
+    "key_factors": [
+      "Chiefs home-field advantage",
+      "Super Bowl champion experience",
+      "Opening night pressure on road team",
+      "Lions' young roster"
+    ],
+    "market_movement": "Expect the line to move slightly in favor of the Chiefs as game day approaches, potentially to -4 or -4.5.",
+    "historical_context": "The Chiefs have won 8 of their last 10 home openers, and defending champions typically perform well in season openers.",
+    "raw_ai_response": "Analysis completed successfully with high confidence in the Chiefs' advantage."
+  },
+  {
+    "original_data": {
+      "title": "NBA Finals: Celtics vs Mavericks Game 1 Preview",
+      "link": "https://example.com/nba-finals-game1",
+      "published": "2024-06-06T19:00:00Z",
+      "summary": "The Boston Celtics host the Dallas Mavericks in Game 1 of the NBA Finals. Celtics are favored by 6.5 points in the opening game.",
+      "feed_url": "https://feeds.feedburner.com/oddsshark/nba",
+      "processed_at": "2024-06-06T19:30:00Z",
+      "odds_info": {
+        "has_odds": true,
+        "odds_type": "game_odds",
+        "teams": ["Celtics", "Mavericks"],
+        "spread": "-6.5",
+        "moneyline": null,
+        "total": null
+      },
+      "source": "Oddsshark",
+      "sport_type": "NBA"
+    },
+    "analysis_timestamp": "2024-06-06T20:00:00Z",
+    "ai_insights": "The Celtics are heavily favored in Game 1, which reflects their strong regular season performance and home-court advantage. However, the Mavericks have shown resilience throughout the playoffs and could cover the spread.",
+    "betting_recommendations": "The Mavericks +6.5 presents good value as they have consistently covered spreads in the playoffs and the Celtics may need time to adjust to Finals pressure.",
+    "confidence_score": 0.78,
+    "risk_assessment": "Medium",
+    "key_factors": [
+      "Celtics' home-court advantage",
+      "Mavericks' playoff resilience",
+      "Finals pressure on both teams",
+      "Celtics' depth advantage"
+    ],
+    "market_movement": "The line may tighten slightly as game time approaches, but expect it to stay above 6 points given the Celtics' strong home record.",
+    "historical_context": "Home teams in Game 1 of the NBA Finals have covered the spread in 60% of cases, but underdogs have performed well in recent years.",
+    "raw_ai_response": "Analysis suggests the Mavericks could cover the spread despite being heavy underdogs."
+  }
+]

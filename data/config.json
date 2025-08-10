@@ -1,0 +1,11 @@
+{
+  "rss_feeds": [
+    "https://feeds.feedburner.com/oddsshark/nfl",
+    "https://feeds.feedburner.com/oddsshark/nba",
+    "https://feeds.feedburner.com/oddsshark/mlb"
+  ],
+  "max_entries_per_feed": 20,
+  "auto_refresh_interval": 300,
+  "data_retention_days": 30,
+  "last_updated": "2025-08-10T11:53:22.682934"
+}

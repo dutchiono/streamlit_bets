@@ -1,0 +1,40 @@
+[
+  {
+    "title": "Lakers vs Warriors - NBA Game Tonight",
+    "link": "https://example.com/game1",
+    "published": "2025-08-10T12:15:21.627075",
+    "summary": "Los Angeles Lakers take on Golden State Warriors. Lakers -3.5, O/U 220.5",
+    "feed_url": "fallback",
+    "processed_at": "2025-08-10T12:15:21.627083",
+    "odds_info": {
+      "has_odds": true,
+      "odds_type": "game_odds",
+      "teams": [
+        "Lakers",
+        "Warriors"
+      ]
+    },
+    "source": "Fallback",
+    "sport_type": "NBA",
+    "category": "NBA"
+  },
+  {
+    "title": "Chiefs vs Bills - NFL Sunday Night Football",
+    "link": "https://example.com/game2",
+    "published": "2025-08-10T12:15:21.627086",
+    "summary": "Kansas City Chiefs vs Buffalo Bills. Chiefs +2.5, O/U 48.5",
+    "feed_url": "fallback",
+    "processed_at": "2025-08-10T12:15:21.627087",
+    "odds_info": {
+      "has_odds": true,
+      "odds_type": "game_odds",
+      "teams": [
+        "Chiefs",
+        "Bills"
+      ]
+    },
+    "source": "Fallback",
+    "sport_type": "NFL",
+    "category": "NFL"
+  }
+]

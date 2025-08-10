@@ -1,0 +1,92 @@
+[
+  {
+    "title": "NFL Week 1: Chiefs vs Lions Odds and Betting Lines",
+    "link": "https://example.com/nfl-chiefs-lions-odds",
+    "published": "2024-09-05T20:00:00Z",
+    "summary": "The Kansas City Chiefs open their Super Bowl defense against the Detroit Lions. Current odds show Chiefs -3.5 with a total of 48.5 points.",
+    "feed_url": "https://feeds.feedburner.com/oddsshark/nfl",
+    "processed_at": "2024-09-05T20:30:00Z",
+    "odds_info": {
+      "has_odds": true,
+      "odds_type": "game_odds",
+      "teams": ["Chiefs", "Lions"],
+      "spread": "-3.5",
+      "moneyline": null,
+      "total": "48.5"
+    },
+    "source": "Oddsshark",
+    "sport_type": "NFL"
+  },
+  {
+    "title": "NBA Finals: Celtics vs Mavericks Game 1 Preview",
+    "link": "https://example.com/nba-finals-game1",
+    "published": "2024-06-06T19:00:00Z",
+    "summary": "The Boston Celtics host the Dallas Mavericks in Game 1 of the NBA Finals. Celtics are favored by 6.5 points in the opening game.",
+    "feed_url": "https://feeds.feedburner.com/oddsshark/nba",
+    "processed_at": "2024-06-06T19:30:00Z",
+    "odds_info": {
+      "has_odds": true,
+      "odds_type": "game_odds",
+      "teams": ["Celtics", "Mavericks"],
+      "spread": "-6.5",
+      "moneyline": null,
+      "total": null
+    },
+    "source": "Oddsshark",
+    "sport_type": "NBA"
+  },
+  {
+    "title": "MLB Trade Deadline: Top Players on the Move",
+    "link": "https://example.com/mlb-trade-deadline",
+    "published": "2024-07-30T18:00:00Z",
+    "summary": "With the MLB trade deadline approaching, several star players could be changing teams. This could significantly impact playoff odds and betting lines.",
+    "feed_url": "https://feeds.feedburner.com/oddsshark/mlb",
+    "processed_at": "2024-07-30T18:30:00Z",
+    "odds_info": {
+      "has_odds": false,
+      "odds_type": null,
+      "teams": [],
+      "spread": null,
+      "moneyline": null,
+      "total": null
+    },
+    "source": "Oddsshark",
+    "sport_type": "MLB"
+  },
+  {
+    "title": "NHL Stanley Cup: Oilers vs Panthers Series Odds",
+    "link": "https://example.com/nhl-stanley-cup-odds",
+    "published": "2024-06-08T20:00:00Z",
+    "summary": "The Edmonton Oilers face the Florida Panthers in the Stanley Cup Finals. Current series odds favor the Panthers at -150.",
+    "feed_url": "https://feeds.feedburner.com/oddsshark/nhl",
+    "processed_at": "2024-06-08T20:30:00Z",
+    "odds_info": {
+      "has_odds": true,
+      "odds_type": "series_odds",
+      "teams": ["Oilers", "Panthers"],
+      "spread": null,
+      "moneyline": "-150",
+      "total": null
+    },
+    "source": "Oddsshark",
+    "sport_type": "NHL"
+  },
+  {
+    "title": "Soccer: Champions League Final Betting Preview",
+    "link": "https://example.com/champions-league-final",
+    "published": "2024-06-01T19:00:00Z",
+    "summary": "Real Madrid takes on Borussia Dortmund in the Champions League final. Madrid is favored by 1.5 goals in this highly anticipated matchup.",
+    "feed_url": "https://feeds.feedburner.com/oddsshark/soccer",
+    "processed_at": "2024-06-01T19:30:00Z",
+    "odds_info": {
+      "has_odds": true,
+      "odds_type": "game_odds",
+      "teams": ["Real Madrid", "Borussia Dortmund"],
+      "spread": "-1.5",
+      "moneyline": null,
+      "total": "2.5"
+    },
+    "source": "Oddsshark",
+    "sport_type": "Soccer"
+  }
+]
